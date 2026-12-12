@@ -1,0 +1,10 @@
+Name,Analogo real,Tasa del analogo,Primary Typing,Secondary Typing,Generation,Legendary Status,Form,Alt Form Flag,Evolution Stage,Number of Evolution,Color ID,Height (dm),Weight (hg),Health,Attack,Defense,Special Attack,Special Defense,Speed,Nivel del encuentro,Ubicacion
+Semillón,Bulbasaur (inicial),45,grass,,10,False,Base,False,1,3,green,7,69,45,49,49,65,65,45,5,Hierba o camino de día
+Semillorio,Venusaur (inicial final),45,grass,fairy,10,False,Base,False,3,3,green,20,1000,80,82,83,100,100,85,36,Hierba o camino de día
+Polillín,Caterpie (bicho de ruta 1),255,bug,,10,False,Base,False,1,3,green,3,29,45,30,35,20,20,45,3,Hierba o camino de día
+Ratoncito,Rattata (roedor común),255,normal,,10,False,Base,False,1,2,brown,3,35,30,56,35,25,35,72,4,Hierba o camino de noche
+Gravalith,Graveler (roca intermedia),120,rock,steel,10,False,Base,False,2,3,gray,10,1050,55,95,115,45,45,35,25,Cueva
+Brumín,Gastly (fantasma inicial),190,ghost,poison,10,False,Base,False,1,3,purple,13,1,30,35,30,100,35,80,20,Hierba o camino de noche
+Dracozor,Dragonite (pseudolegendario),45,dragon,flying,10,False,Base,False,3,3,brown,22,2100,91,134,95,100,100,80,55,Hierba o camino de día
+Aurorion,Lugia / Ho-Oh (legendario de portada),3,psychic,fairy,10,True,Base,False,1,1,white,32,4500,100,90,110,150,140,90,60,Cueva
+Xenófilo,Nihilego (ultraente),45,rock,poison,10,True,Base,False,1,1,white,12,555,109,53,47,127,131,103,55,Hierba o camino de día

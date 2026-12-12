@@ -1,0 +1,26 @@
+,pearson,spearman,info_mutua
+Base Stat Total,-0.697,-0.706,0.793
+Health,-0.454,-0.494,0.355
+Evolution Stage,-0.355,-0.21,0.327
+Special Defense,-0.5,-0.523,0.266
+Number of Evolution,0.168,0.208,0.255
+Defense,-0.437,-0.471,0.245
+Special Attack,-0.492,-0.52,0.239
+legendario,-0.341,-0.477,0.238
+log_peso,-0.405,-0.423,0.236
+Speed,-0.406,-0.424,0.235
+log_altura,-0.471,-0.484,0.234
+es_final,-0.578,-0.536,0.229
+Attack,-0.507,-0.518,0.215
+prop_ps,0.075,0.136,0.205
+prop_def_esp,-0.005,-0.029,0.172
+prop_defensa,0.036,0.019,0.166
+prop_at_esp,-0.127,-0.143,0.164
+sin_evolucion,-0.301,-0.41,0.163
+gen_num,-0.079,-0.098,0.104
+prop_ataque,-0.055,-0.056,0.092
+densidad,0.063,0.106,0.067
+ofensiva_defensiva,-0.078,-0.096,0.061
+es_regional,0.034,0.06,0.011
+es_mega,-0.127,-0.138,0.008
+forma_alterna,-0.109,-0.125,0.0

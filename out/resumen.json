@@ -1,0 +1,477 @@
+{
+ "filas": 1184,
+ "columnas": 24,
+ "duplicados": 0,
+ "excluidas": {
+  "Name": "Identificador único: no generaliza a especies nuevas",
+  "National Dex #": "Se usa solo como clave de grupo en la partición (evita fuga entre formas de una especie)",
+  "Height (in)": "Duplica Height (dm) en otra unidad",
+  "Weight (lbs)": "Duplica Weight (hg) en otra unidad y redondea a 0 los Pokémon de menos de 0,5 lb",
+  "Secondary Typing Flag": "Se deduce de Secondary Typing (ninguno / con tipo)"
+ },
+ "corr_altura_unidades": 1.0,
+ "corr_peso_unidades": 1.0,
+ "bst_igual_suma": true,
+ "flag_coherente": true,
+ "nulos": {
+  "Secondary Typing": 530
+ },
+ "descripcion": {
+  "Catch Rate": {
+   "mean": 92.2,
+   "std": 75.72,
+   "min": 3.0,
+   "25%": 45.0,
+   "50%": 60.0,
+   "75%": 127.0,
+   "max": 255.0,
+   "asimetria": 0.96
+  },
+  "Height (dm)": {
+   "mean": 12.83,
+   "std": 13.65,
+   "min": 1.0,
+   "25%": 6.0,
+   "50%": 10.0,
+   "75%": 16.0,
+   "max": 200.0,
+   "asimetria": 5.62
+  },
+  "Weight (hg)": {
+   "mean": 731.0,
+   "std": 1311.06,
+   "min": 1.0,
+   "25%": 89.75,
+   "50%": 300.0,
+   "75%": 775.5,
+   "max": 9999.0,
+   "asimetria": 4.04
+  },
+  "Base Stat Total": {
+   "mean": 441.63,
+   "std": 119.3,
+   "min": 175.0,
+   "25%": 330.0,
+   "50%": 464.5,
+   "75%": 520.0,
+   "max": 780.0,
+   "asimetria": -0.01
+  },
+  "Health": {
+   "mean": 70.91,
+   "std": 26.41,
+   "min": 1.0,
+   "25%": 52.0,
+   "50%": 70.0,
+   "75%": 85.0,
+   "max": 255.0,
+   "asimetria": 1.47
+  },
+  "Attack": {
+   "mean": 80.99,
+   "std": 31.96,
+   "min": 5.0,
+   "25%": 57.0,
+   "50%": 80.0,
+   "75%": 100.0,
+   "max": 190.0,
+   "asimetria": 0.42
+  },
+  "Defense": {
+   "mean": 74.82,
+   "std": 30.32,
+   "min": 5.0,
+   "25%": 52.0,
+   "50%": 70.0,
+   "75%": 91.0,
+   "max": 230.0,
+   "asimetria": 1.02
+  },
+  "Special Attack": {
+   "mean": 72.92,
+   "std": 32.43,
+   "min": 10.0,
+   "25%": 50.0,
+   "50%": 65.0,
+   "75%": 95.0,
+   "max": 194.0,
+   "asimetria": 0.68
+  },
+  "Special Defense": {
+   "mean": 72.27,
+   "std": 27.1,
+   "min": 20.0,
+   "25%": 51.0,
+   "50%": 70.0,
+   "75%": 90.0,
+   "max": 230.0,
+   "asimetria": 0.7
+  },
+  "Speed": {
+   "mean": 69.73,
+   "std": 30.11,
+   "min": 5.0,
+   "25%": 45.0,
+   "50%": 67.5,
+   "75%": 91.0,
+   "max": 200.0,
+   "asimetria": 0.34
+  },
+  "Evolution Stage": {
+   "mean": 1.6,
+   "std": 0.7,
+   "min": 1.0,
+   "25%": 1.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 3.0,
+   "asimetria": 0.74
+  },
+  "Number of Evolution": {
+   "mean": 2.11,
+   "std": 0.74,
+   "min": 1.0,
+   "25%": 2.0,
+   "50%": 2.0,
+   "75%": 3.0,
+   "max": 3.0,
+   "asimetria": -0.17
+  }
+ },
+ "tasa_valores_distintos": 38,
+ "tasa_top": {
+  "45": 374,
+  "255": 101,
+  "190": 100,
+  "3": 97,
+  "75": 85
+ },
+ "categoricas": {
+  "Primary Typing": 18,
+  "Secondary Typing": 19,
+  "Generation": 9,
+  "Color ID": 10,
+  "Form": 57
+ },
+ "atipicos_iqr": {
+  "Height (dm)": {
+   "lim_inf": -9.0,
+   "lim_sup": 31.0,
+   "n": 54,
+   "n_tras_log": 16
+  },
+  "Weight (hg)": {
+   "lim_inf": -938.9,
+   "lim_sup": 1804.1,
+   "n": 122,
+   "n_tras_log": 7
+  },
+  "Health": {
+   "lim_inf": 2.5,
+   "lim_sup": 134.5,
+   "n": 25
+  },
+  "Attack": {
+   "lim_inf": -7.5,
+   "lim_sup": 164.5,
+   "n": 12
+  },
+  "Defense": {
+   "lim_inf": -6.5,
+   "lim_sup": 149.5,
+   "n": 23
+  },
+  "Special Attack": {
+   "lim_inf": -17.5,
+   "lim_sup": 162.5,
+   "n": 12
+  },
+  "Special Defense": {
+   "lim_inf": -7.5,
+   "lim_sup": 148.5,
+   "n": 13
+  },
+  "Speed": {
+   "lim_inf": -24.0,
+   "lim_sup": 160.0,
+   "n": 1
+  },
+  "Base Stat Total": {
+   "lim_inf": 45.0,
+   "lim_sup": 805.0,
+   "n": 0
+  }
+ },
+ "ejemplos_extremos": [
+  [
+   "cosmoem",
+   9999
+  ],
+  [
+   "celesteela",
+   9999
+  ],
+  [
+   "groudon-primal",
+   9997
+  ],
+  [
+   "blissey",
+   255
+  ],
+  [
+   "chansey",
+   250
+  ]
+ ],
+ "spearman_legendario_original": -0.482,
+ "legendario_corregidos": 44,
+ "legendario_corregidos_megas": 42,
+ "legendario_corregidos_nombres": [
+  "venusaur-mega",
+  "charizard-mega-x",
+  "charizard-mega-y",
+  "blastoise-mega",
+  "beedrill-mega",
+  "pidgeot-mega"
+ ],
+ "legendarios_tras_correccion": 154,
+ "spearman_legendario_corregido": -0.477,
+ "mediana_tasa_legendario": {
+  "false": 75.0,
+  "true": 3.0
+ },
+ "peso_tope_9999": [
+  "cosmoem",
+  "celesteela"
+ ],
+ "peso_lbs_cero": [
+  "gastly",
+  "haunter",
+  "flabebe",
+  "cutiefly",
+  "cosmog",
+  "kartana",
+  "sinistea"
+ ],
+ "relaciones": {
+  "Base Stat Total": {
+   "pearson": -0.697,
+   "spearman": -0.706,
+   "info_mutua": 0.793
+  },
+  "Health": {
+   "pearson": -0.454,
+   "spearman": -0.494,
+   "info_mutua": 0.355
+  },
+  "Evolution Stage": {
+   "pearson": -0.355,
+   "spearman": -0.21,
+   "info_mutua": 0.327
+  },
+  "Special Defense": {
+   "pearson": -0.5,
+   "spearman": -0.523,
+   "info_mutua": 0.266
+  },
+  "Number of Evolution": {
+   "pearson": 0.168,
+   "spearman": 0.208,
+   "info_mutua": 0.255
+  },
+  "Defense": {
+   "pearson": -0.437,
+   "spearman": -0.471,
+   "info_mutua": 0.245
+  },
+  "Special Attack": {
+   "pearson": -0.492,
+   "spearman": -0.52,
+   "info_mutua": 0.239
+  },
+  "legendario": {
+   "pearson": -0.341,
+   "spearman": -0.477,
+   "info_mutua": 0.238
+  },
+  "log_peso": {
+   "pearson": -0.405,
+   "spearman": -0.423,
+   "info_mutua": 0.236
+  },
+  "Speed": {
+   "pearson": -0.406,
+   "spearman": -0.424,
+   "info_mutua": 0.235
+  },
+  "log_altura": {
+   "pearson": -0.471,
+   "spearman": -0.484,
+   "info_mutua": 0.234
+  },
+  "es_final": {
+   "pearson": -0.578,
+   "spearman": -0.536,
+   "info_mutua": 0.229
+  },
+  "Attack": {
+   "pearson": -0.507,
+   "spearman": -0.518,
+   "info_mutua": 0.215
+  },
+  "prop_ps": {
+   "pearson": 0.075,
+   "spearman": 0.136,
+   "info_mutua": 0.205
+  },
+  "prop_def_esp": {
+   "pearson": -0.005,
+   "spearman": -0.029,
+   "info_mutua": 0.172
+  },
+  "prop_defensa": {
+   "pearson": 0.036,
+   "spearman": 0.019,
+   "info_mutua": 0.166
+  },
+  "prop_at_esp": {
+   "pearson": -0.127,
+   "spearman": -0.143,
+   "info_mutua": 0.164
+  },
+  "sin_evolucion": {
+   "pearson": -0.301,
+   "spearman": -0.41,
+   "info_mutua": 0.163
+  },
+  "gen_num": {
+   "pearson": -0.079,
+   "spearman": -0.098,
+   "info_mutua": 0.104
+  },
+  "prop_ataque": {
+   "pearson": -0.055,
+   "spearman": -0.056,
+   "info_mutua": 0.092
+  },
+  "densidad": {
+   "pearson": 0.063,
+   "spearman": 0.106,
+   "info_mutua": 0.067
+  },
+  "ofensiva_defensiva": {
+   "pearson": -0.078,
+   "spearman": -0.096,
+   "info_mutua": 0.061
+  },
+  "es_regional": {
+   "pearson": 0.034,
+   "spearman": 0.06,
+   "info_mutua": 0.011
+  },
+  "es_mega": {
+   "pearson": -0.127,
+   "spearman": -0.138,
+   "info_mutua": 0.008
+  },
+  "forma_alterna": {
+   "pearson": -0.109,
+   "spearman": -0.125,
+   "info_mutua": 0.0
+  }
+ },
+ "relaciones_categoricas": {
+  "Primary Typing": {
+   "H": 105.6,
+   "p": 8.05e-15,
+   "eta2": 0.07
+  },
+  "Secondary Typing": {
+   "H": 91.2,
+   "p": 8.7e-12,
+   "eta2": 0.068
+  },
+  "Color ID": {
+   "H": 35.0,
+   "p": 5.92e-05,
+   "eta2": 0.026
+  },
+  "Generation": {
+   "H": 32.2,
+   "p": 8.46e-05,
+   "eta2": 0.02
+  }
+ },
+ "pca_varianza": [
+  0.452,
+  0.183,
+  0.139,
+  0.112,
+  0.069,
+  0.046
+ ],
+ "pca_acumulada": [
+  0.452,
+  0.635,
+  0.774,
+  0.885,
+  0.954,
+  1.0
+ ],
+ "pca_cargas_pc1": {
+  "Health": 0.409,
+  "Attack": 0.442,
+  "Defense": 0.391,
+  "Special Attack": 0.433,
+  "Special Defense": 0.45,
+  "Speed": 0.307
+ },
+ "corr_pc1_bst": 0.997,
+ "comp_90": 5,
+ "r2_bst_desde_stats": 1.0,
+ "descarte_entrenamiento": {
+  "es_regional": {
+   "info_mutua": 0.011,
+   "spearman": 0.065
+  }
+ },
+ "descartadas_por_relacion": [
+  "es_regional"
+ ],
+ "final_numericas": [
+  "Base Stat Total",
+  "prop_ps",
+  "prop_ataque",
+  "prop_defensa",
+  "prop_at_esp",
+  "prop_def_esp",
+  "log_peso",
+  "log_altura",
+  "densidad",
+  "Evolution Stage",
+  "Number of Evolution",
+  "es_final",
+  "sin_evolucion",
+  "legendario",
+  "es_mega",
+  "forma_alterna",
+  "gen_num",
+  "ofensiva_defensiva"
+ ],
+ "onehot_columnas": {
+  "tipo1": 18,
+  "tipo2": 19,
+  "color": 10
+ },
+ "predictoras_finales": 65,
+ "predictoras_numericas": 18,
+ "tramos_tasa": {
+  "3": 97,
+  "4-45": 461,
+  "46-120": 324,
+  "121-255": 302
+ },
+ "filas_gen1_7": 956,
+ "formas_alternas": 159
+}

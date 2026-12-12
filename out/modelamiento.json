@@ -1,0 +1,521 @@
+{
+ "particion": {
+  "entrenamiento": 827,
+  "prueba": 357,
+  "pct_prueba": 30.2,
+  "especies_entrenamiento": 717,
+  "especies_prueba": 308,
+  "tramos_entrenamiento": {
+   "0": 68,
+   "1": 322,
+   "2": 225,
+   "3": 212
+  },
+  "tramos_prueba": {
+   "0": 29,
+   "1": 139,
+   "2": 99,
+   "3": 90
+  }
+ },
+ "ajuste": {
+  "Ridge": {
+   "maelog_cv": 0.539,
+   "mae_cv": 37.92,
+   "mejores": {
+    "alpha": "10"
+   },
+   "combinaciones": 6,
+   "segundos": 2
+  },
+  "KNN": {
+   "maelog_cv": 0.577,
+   "mae_cv": 40.75,
+   "mejores": {
+    "n_neighbors": "10",
+    "p": "1",
+    "weights": "distance"
+   },
+   "combinaciones": 28,
+   "segundos": 1
+  },
+  "Árbol de decisión": {
+   "maelog_cv": 0.433,
+   "mae_cv": 29.09,
+   "mejores": {
+    "criterion": "absolute_error",
+    "max_depth": "5",
+    "min_samples_leaf": "10"
+   },
+   "combinaciones": 70,
+   "segundos": 5
+  },
+  "SVR": {
+   "maelog_cv": 0.479,
+   "mae_cv": 32.91,
+   "mejores": {
+    "C": "3",
+    "epsilon": "0.01",
+    "gamma": "0.003"
+   },
+   "combinaciones": 80,
+   "segundos": 9
+  },
+  "MLP": {
+   "maelog_cv": 0.544,
+   "mae_cv": 37.24,
+   "mejores": {
+    "alpha": "0.1",
+    "hidden_layer_sizes": "(128, 64)",
+    "learning_rate_init": "0.01"
+   },
+   "combinaciones": 32,
+   "segundos": 10
+  },
+  "Random Forest (bagging)": {
+   "maelog_cv": 0.433,
+   "mae_cv": 30.38,
+   "mejores": {
+    "max_depth": "None",
+    "max_features": "1.0",
+    "min_samples_leaf": "2"
+   },
+   "combinaciones": 32,
+   "segundos": 68
+  },
+  "Gradient Boosting (boosting)": {
+   "maelog_cv": 0.439,
+   "mae_cv": 31.05,
+   "mejores": {
+    "learning_rate": "0.03",
+    "loss": "absolute_error",
+    "max_depth": "3",
+    "n_estimators": "300",
+    "subsample": "0.8"
+   },
+   "combinaciones": 72,
+   "segundos": 256
+  },
+  "Votación": {
+   "maelog_cv": null,
+   "mae_cv": null,
+   "mejores": {
+    "miembros": "Árbol de decisión, SVR, Ridge",
+    "pesos": "iguales"
+   },
+   "combinaciones": 1,
+   "segundos": 0
+  }
+ },
+ "votacion_miembros": [
+  "Árbol de decisión",
+  "SVR",
+  "Ridge"
+ ],
+ "cv_repetida": {
+  "repeticiones": 3,
+  "pliegues": 5,
+  "n_por_modelo": 15,
+  "resumen": {
+   "Ridge": {
+    "media": 0.537,
+    "desv": 0.046,
+    "min": 0.453,
+    "max": 0.608,
+    "mae_media": 37.85
+   },
+   "KNN": {
+    "media": 0.586,
+    "desv": 0.044,
+    "min": 0.521,
+    "max": 0.662,
+    "mae_media": 41.37
+   },
+   "Árbol de decisión": {
+    "media": 0.447,
+    "desv": 0.062,
+    "min": 0.344,
+    "max": 0.549,
+    "mae_media": 30.88
+   },
+   "SVR": {
+    "media": 0.483,
+    "desv": 0.053,
+    "min": 0.395,
+    "max": 0.567,
+    "mae_media": 33.51
+   },
+   "MLP": {
+    "media": 0.552,
+    "desv": 0.053,
+    "min": 0.474,
+    "max": 0.647,
+    "mae_media": 37.75
+   },
+   "Votación": {
+    "media": 0.481,
+    "desv": 0.048,
+    "min": 0.41,
+    "max": 0.561,
+    "mae_media": 32.87
+   },
+   "Random Forest (bagging)": {
+    "media": 0.442,
+    "desv": 0.05,
+    "min": 0.352,
+    "max": 0.536,
+    "mae_media": 30.41
+   },
+   "Gradient Boosting (boosting)": {
+    "media": 0.443,
+    "desv": 0.057,
+    "min": 0.341,
+    "max": 0.545,
+    "mae_media": 30.92
+   }
+  }
+ },
+ "anova": {
+  "F": 17.09,
+  "p": 3.225e-15,
+  "levene_p": 0.9638
+ },
+ "mejor_cv": "Random Forest (bagging)",
+ "tukey_vs_mejor": {
+  "Ridge": {
+   "dif": 0.095,
+   "p": 0.0001
+  },
+  "KNN": {
+   "dif": 0.144,
+   "p": 0.0
+  },
+  "Árbol de decisión": {
+   "dif": 0.005,
+   "p": 1.0
+  },
+  "SVR": {
+   "dif": 0.041,
+   "p": 0.3855
+  },
+  "MLP": {
+   "dif": 0.11,
+   "p": 0.0
+  },
+  "Votación": {
+   "dif": 0.038,
+   "p": 0.4758
+  },
+  "Gradient Boosting (boosting)": {
+   "dif": 0.001,
+   "p": 1.0
+  }
+ },
+ "grupo_sin_diferencia": [
+  "Árbol de decisión",
+  "SVR",
+  "Votación",
+  "Random Forest (bagging)",
+  "Gradient Boosting (boosting)"
+ ],
+ "tukey_matriz_p": {
+  "Ridge": {
+   "Ridge": 1.0,
+   "KNN": 0.1768,
+   "Árbol de decisión": 0.0001,
+   "SVR": 0.0917,
+   "MLP": 0.9935,
+   "Votación": 0.0638,
+   "Random Forest (bagging)": 0.0001,
+   "Gradient Boosting (boosting)": 0.0001
+  },
+  "KNN": {
+   "Ridge": 0.1768,
+   "KNN": 1.0,
+   "Árbol de decisión": 0.0,
+   "SVR": 0.0,
+   "MLP": 0.6302,
+   "Votación": 0.0,
+   "Random Forest (bagging)": 0.0,
+   "Gradient Boosting (boosting)": 0.0
+  },
+  "Árbol de decisión": {
+   "Ridge": 0.0001,
+   "KNN": 0.0,
+   "Árbol de decisión": 1.0,
+   "SVR": 0.5416,
+   "MLP": 0.0,
+   "Votación": 0.6369,
+   "Random Forest (bagging)": 1.0,
+   "Gradient Boosting (boosting)": 1.0
+  },
+  "SVR": {
+   "Ridge": 0.0917,
+   "KNN": 0.0,
+   "Árbol de decisión": 0.5416,
+   "SVR": 1.0,
+   "MLP": 0.0094,
+   "Votación": 1.0,
+   "Random Forest (bagging)": 0.3855,
+   "Gradient Boosting (boosting)": 0.413
+  },
+  "MLP": {
+   "Ridge": 0.9935,
+   "KNN": 0.6302,
+   "Árbol de decisión": 0.0,
+   "SVR": 0.0094,
+   "MLP": 1.0,
+   "Votación": 0.0059,
+   "Random Forest (bagging)": 0.0,
+   "Gradient Boosting (boosting)": 0.0
+  },
+  "Votación": {
+   "Ridge": 0.0638,
+   "KNN": 0.0,
+   "Árbol de decisión": 0.6369,
+   "SVR": 1.0,
+   "MLP": 0.0059,
+   "Votación": 1.0,
+   "Random Forest (bagging)": 0.4758,
+   "Gradient Boosting (boosting)": 0.5053
+  },
+  "Random Forest (bagging)": {
+   "Ridge": 0.0001,
+   "KNN": 0.0,
+   "Árbol de decisión": 1.0,
+   "SVR": 0.3855,
+   "MLP": 0.0,
+   "Votación": 0.4758,
+   "Random Forest (bagging)": 1.0,
+   "Gradient Boosting (boosting)": 1.0
+  },
+  "Gradient Boosting (boosting)": {
+   "Ridge": 0.0001,
+   "KNN": 0.0,
+   "Árbol de decisión": 1.0,
+   "SVR": 0.413,
+   "MLP": 0.0,
+   "Votación": 0.5053,
+   "Random Forest (bagging)": 1.0,
+   "Gradient Boosting (boosting)": 1.0
+  }
+ },
+ "prueba": {
+  "Ridge": {
+   "MAE_log": 0.498,
+   "MAE": 37.05,
+   "MAPE": 60.8,
+   "RMSE": 53.14,
+   "R2": 0.52
+  },
+  "KNN": {
+   "MAE_log": 0.561,
+   "MAE": 42.47,
+   "MAPE": 80.2,
+   "RMSE": 60.75,
+   "R2": 0.373
+  },
+  "Árbol de decisión": {
+   "MAE_log": 0.383,
+   "MAE": 27.46,
+   "MAPE": 75.3,
+   "RMSE": 49.27,
+   "R2": 0.588
+  },
+  "SVR": {
+   "MAE_log": 0.426,
+   "MAE": 31.09,
+   "MAPE": 57.9,
+   "RMSE": 46.54,
+   "R2": 0.632
+  },
+  "MLP": {
+   "MAE_log": 0.507,
+   "MAE": 37.88,
+   "MAPE": 76.6,
+   "RMSE": 53.62,
+   "R2": 0.512
+  },
+  "Votación": {
+   "MAE_log": 0.426,
+   "MAE": 30.61,
+   "MAPE": 63.2,
+   "RMSE": 45.22,
+   "R2": 0.653
+  },
+  "Random Forest (bagging)": {
+   "MAE_log": 0.402,
+   "MAE": 28.11,
+   "MAPE": 61.6,
+   "RMSE": 43.76,
+   "R2": 0.675
+  },
+  "Gradient Boosting (boosting)": {
+   "MAE_log": 0.397,
+   "MAE": 29.05,
+   "MAPE": 55.3,
+   "RMSE": 44.48,
+   "R2": 0.664
+  },
+  "Línea base: mediana": {
+   "MAE_log": 0.827,
+   "MAE": 58.34,
+   "MAPE": 210.1,
+   "RMSE": 83.85,
+   "R2": -0.195
+  },
+  "Línea base: legendario × etapa": {
+   "MAE_log": 0.513,
+   "MAE": 42.71,
+   "MAPE": 92.9,
+   "RMSE": 63.09,
+   "R2": 0.324
+  }
+ },
+ "mejor_prueba": "Árbol de decisión",
+ "error_bolas": {
+  "escenario": "Generación VII, Ultra Ball, barra a la mitad, sin estado",
+  "mae_bolas": 1.42,
+  "mediana_error_bolas": 0.35,
+  "pct_misma_cantidad": 56.9,
+  "pct_error_max_1": 83.2
+ },
+ "error_por_tramo": {
+  "3": {
+   "n": 29,
+   "MAE": 10.1
+  },
+  "4–45": {
+   "n": 139,
+   "MAE": 17.3
+  },
+  "46–120": {
+   "n": 99,
+   "MAE": 22.4
+  },
+  "121–255": {
+   "n": 90,
+   "MAE": 56.9
+  }
+ },
+ "sesgo_por_tramo": {
+  "3": 10.1,
+  "4–45": 14.3,
+  "46–120": -4.9,
+  "121–255": -53.6
+ },
+ "peores": [
+  [
+   "audino-mega",
+   255,
+   42.6
+  ],
+  [
+   "bronzor",
+   255,
+   52.9
+  ],
+  [
+   "grubbin",
+   255,
+   80.3
+  ],
+  [
+   "vanillite",
+   255,
+   83.9
+  ],
+  [
+   "poliwag",
+   255,
+   86.0
+  ],
+  [
+   "audino",
+   255,
+   87.8
+  ]
+ ],
+ "ejemplos": [
+  [
+   "pikachu",
+   190,
+   81.0
+  ],
+  [
+   "snorlax",
+   25,
+   47.4
+  ],
+  [
+   "dragonite",
+   45,
+   48.0
+  ]
+ ],
+ "importancia": {
+  "legendario": 0.315,
+  "Base Stat Total": 0.302,
+  "es_final": 0.062,
+  "Number of Evolution": 0.044,
+  "Evolution Stage": 0.025,
+  "gen_num": 0.01,
+  "prop_at_esp": 0.007,
+  "prop_ps": 0.006,
+  "log_altura": 0.005,
+  "log_peso": 0.005
+ },
+ "seguridad_legendarios": {
+  "percentiles_cv": {
+   "50": {
+    "MAE": 30.4,
+    "MAE_log": 0.422,
+    "leg_menos_mitad": 16.4,
+    "leg_mas_doble": 24.1
+   },
+   "40": {
+    "MAE": 30.36,
+    "MAE_log": 0.425,
+    "leg_menos_mitad": 11.2,
+    "leg_mas_doble": 30.2
+   },
+   "30": {
+    "MAE": 30.31,
+    "MAE_log": 0.422,
+    "leg_menos_mitad": 6.9,
+    "leg_mas_doble": 34.5
+   },
+   "25": {
+    "MAE": 30.29,
+    "MAE_log": 0.423,
+    "leg_menos_mitad": 2.6,
+    "leg_mas_doble": 35.3
+   },
+   "20": {
+    "MAE": 30.29,
+    "MAE_log": 0.424,
+    "leg_menos_mitad": 0.0,
+    "leg_mas_doble": 37.1
+   },
+   "10": {
+    "MAE": 30.29,
+    "MAE_log": 0.425,
+    "leg_menos_mitad": 0.0,
+    "leg_mas_doble": 37.1
+   }
+  },
+  "percentil": 25,
+  "prueba_sin_regla": {
+   "MAE": 28.11,
+   "MAE_log": 0.402,
+   "leg_menos_mitad": 28.9,
+   "leg_mas_doble": 13.2
+  },
+  "prueba_con_regla": {
+   "MAE": 28.0,
+   "MAE_log": 0.375,
+   "leg_menos_mitad": 2.6,
+   "leg_mas_doble": 23.7
+  }
+ }
+}

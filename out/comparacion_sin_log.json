@@ -1,0 +1,20 @@
+{
+ "sin_log": {
+  "MAE": 29.33,
+  "MAE_log": 0.468,
+  "mediana_pred_tasa3": 21.7,
+  "bolas_mediana_real_tasa3": 22.6,
+  "bolas_mediana_pred_tasa3": 5.1,
+  "pct_leg_bolas_menos_mitad": 60.5
+ },
+ "con_log": {
+  "MAE": 28.11,
+  "MAE_log": 0.402,
+  "mediana_pred_tasa3": 6.1,
+  "bolas_mediana_real_tasa3": 22.6,
+  "bolas_mediana_pred_tasa3": 13.3,
+  "pct_leg_bolas_menos_mitad": 28.9
+ },
+ "n_legendarios_prueba": 38,
+ "n_tasa3_prueba": 29
+}
